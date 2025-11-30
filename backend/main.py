@@ -5,11 +5,9 @@ from fastapi.middleware.cors import CORSMiddleware
 
 app = FastAPI()
 
-# 👉 Cuando ya tengas tu frontend en Vercel, pon aquí su URL:
-#    p.ej. "https://nqueens-frontend.vercel.app"
 origins = [
-    "http://localhost:5173",  # para desarrollo local
-    "https://TU-FRONTEND.vercel.app",  # 👈 reemplaza esto después del deploy
+    "http://localhost:5173",
+    "https://project1-n-reinas.vercel.app/",
 ]
 
 app.add_middleware(

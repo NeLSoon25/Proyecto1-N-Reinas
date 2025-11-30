@@ -17,7 +17,7 @@ type SolveResponse = {
   current_step_index?: number;
 };
 
-const API_URL = "/api/solve";
+const API_URL = "https://project1-backend-nu.vercel.app/api/solve";
 
 const NQueensApp: React.FC = () => {
   const [n, setN] = useState(8);
