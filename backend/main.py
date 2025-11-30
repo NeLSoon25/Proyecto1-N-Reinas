@@ -7,7 +7,7 @@ app = FastAPI()
 
 origins = [
     "http://localhost:5173",
-    "https://project1-n-reinas.vercel.app/",
+    "https://project1-n-reinas.vercel.app",
 ]
 
 app.add_middleware(
